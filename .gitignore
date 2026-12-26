@@ -1,0 +1,11 @@
+.lake/
+*.olean
+*.ilean
+*.olean.private
+*.olean.server
+*.ir
+__pycache__/
+*.aux
+*.log
+*.out
+*.synctex.gz
